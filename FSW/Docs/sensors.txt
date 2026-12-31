@@ -1,0 +1,8 @@
+Gyroscope - MPU-9250 
+Pressure and temperatur - BME280
+Current sensor - INA219 
+GPS - Spark Fun GPS(SAM-M8Q) 
+Airspeed sensor - MS4525DO 
+Camera - 
+    Adafruit3202 
+    ESP32 CAM
